@@ -1,0 +1,8 @@
+C:\Users\UPN\Documents\Semana_8_ESDAT\Semana_8\bin\Debug\Semana_8.exe.config
+C:\Users\UPN\Documents\Semana_8_ESDAT\Semana_8\bin\Debug\Semana_8.exe
+C:\Users\UPN\Documents\Semana_8_ESDAT\Semana_8\bin\Debug\Semana_8.pdb
+C:\Users\UPN\Documents\Semana_8_ESDAT\Semana_8\obj\Debug\Semana_8.csproj.AssemblyReference.cache
+C:\Users\UPN\Documents\Semana_8_ESDAT\Semana_8\obj\Debug\Semana_8.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Documents\Semana_8_ESDAT\Semana_8\obj\Debug\Semana_8.exe
+C:\Users\UPN\Documents\Semana_8_ESDAT\Semana_8\obj\Debug\Semana_8.pdb
+C:\Users\UPN\Documents\Semana_8_ESDAT\Semana_8\obj\Debug\Semana_8.exe.config
